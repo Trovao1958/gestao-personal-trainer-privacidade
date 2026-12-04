@@ -1,6 +1,6 @@
 # Política de Privacidade — Gestão Personal Trainer
 
-Atualizado em: 29/11/2026.
+Atualizado em: 03/12/2026.
 
 ## Responsável e contato
 
@@ -9,9 +9,9 @@ E-mail: prtoninhotrovao@gmail.com.
 
 ## Dados tratados e finalidade
 
-O aplicativo permite ao profissional cadastrar nomes, telefones, objetivos e observações de alunos; organizar atendimentos; registrar exercícios, treinos, desempenho e avaliações físicas; e controlar movimentações financeiras e mensalidades.
+O aplicativo permite ao profissional cadastrar nomes, telefones, datas de nascimento opcionais, objetivos e observações de alunos; organizar atendimentos; registrar exercícios, treinos, desempenho e avaliações físicas; e controlar movimentações financeiras e mensalidades.
 
-Essas informações são utilizadas nas funcionalidades de gestão, acompanhamento e geração de relatórios. Avaliações físicas e observações podem conter informações pessoais sensíveis. O profissional deve cadastrar somente informações necessárias e informar seus alunos sobre o uso dos dados.
+Essas informações são utilizadas nas funcionalidades de gestão, acompanhamento e geração de relatórios. A data de nascimento é opcional e utilizada para o cálculo automático da idade do aluno. Avaliações físicas e observações podem conter informações pessoais sensíveis. O profissional deve cadastrar somente informações necessárias e informar seus alunos sobre o uso dos dados.
 
 ## Armazenamento e backups
 
